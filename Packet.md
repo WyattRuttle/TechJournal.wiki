@@ -1,0 +1,1 @@
+A packet is very similar to a real package. It is a set of data that contains a source, destination, and information. It is sent over a network such as the internet or a local area network.
