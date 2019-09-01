@@ -1,6 +1,6 @@
 * [[Packet]]
 * [[Default Gateway]]
-* [[Netmask]]
+* [[DHCP]]
 
 # Firewalls
 * [[OpnSense]]
