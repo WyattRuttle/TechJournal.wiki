@@ -1,0 +1,1 @@
+The default gateway is the gateway that is used when no other gateway is specified. Gateways are the access points that computers use to send and retrieve information from other networks.
