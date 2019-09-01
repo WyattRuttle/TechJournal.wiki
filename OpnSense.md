@@ -2,4 +2,5 @@
 * Log into the web interface (User: root, Password:******) 
 
 * Click "Next" in Setup Wizard
-*
+* Hostname: fw1-wyatt
+* Domain: wyatt.local
