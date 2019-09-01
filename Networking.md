@@ -1,6 +1,6 @@
-*Packet
-*Default Gateway
-*Netmask
+* Packet
+* Default Gateway
+* Netmask
 
 # Firewalls
 * [[OpnSense]]
