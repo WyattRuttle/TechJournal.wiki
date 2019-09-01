@@ -1,0 +1,1 @@
+DHCP, or Dynamic Host Configuration Protocol, assigns and keeps track of IP addresses. IP addresses are rarely static, so DHCP is the protocol that makes sure everything goes to the proper place. 
