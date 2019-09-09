@@ -1,0 +1,1 @@
+The TLD servers direct the query to the authoritative DNS servers. The authoritative name servers hold all the information for a domain. This is then redirected to the recursive server to get the record. 
