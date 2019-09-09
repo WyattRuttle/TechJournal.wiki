@@ -1,0 +1,1 @@
+ “A” is used for the host address and is the most common type of DNS record. “A” translates domain names such as “www.champlain.edu” to an IP address
