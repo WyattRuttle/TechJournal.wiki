@@ -1,0 +1,1 @@
+The root name servers are 13 servers that redirect the query to TLD (top-level domain) servers.
