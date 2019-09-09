@@ -1,0 +1,1 @@
+The record is then stored in the authoritative name servers cache. This record may expire to make sure it does not go out of date. The recursive server can now lookup up the address next time it is requested so that the process does not need to repeat. 
