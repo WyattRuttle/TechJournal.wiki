@@ -1,0 +1,1 @@
+After looking in the cache, the recursive DNS servers from the ISP (internet service provider) are queried. Recursive DNS servers check their own cache and usually have all the popular domains cached. However, if the information is not found in the cache than it is sent to the root name servers. 
