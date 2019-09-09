@@ -1,0 +1,1 @@
+The record is returned to the computer. Here, the computer stores the address in cache and gives the IP to the browser where the website is then accessed via its webserver.
