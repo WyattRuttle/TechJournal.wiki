@@ -1,0 +1,1 @@
+Resolving a hostname starts by checking the local DNS cache. If the information isn't in cache, a DNS query is performed.
