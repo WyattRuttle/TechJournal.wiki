@@ -1,0 +1,1 @@
+ CNAME or, canonical name for an alias, is used to give a computer more than one name based on the role is it fulfilling. For instance, if computerA is an FTP server and a webserver it can be defined by the CNAME records as two different things even though both just mean computerA.
