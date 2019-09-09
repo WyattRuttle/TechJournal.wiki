@@ -1,0 +1,1 @@
+ PTR or, domain name pointer, is the opposite of “A”. PTR creates a reverse map and routes IP addresses to domain names.
