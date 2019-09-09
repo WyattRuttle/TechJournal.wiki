@@ -1,0 +1,1 @@
+TLD name servers are organized by .com, .org, .us, etc. Each of these has its own servers. The TLD name servers is another place that the query gets redirected and refined.
