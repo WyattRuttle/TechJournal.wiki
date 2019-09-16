@@ -1,5 +1,5 @@
 * This lab's objective was to configure CentOS
-* Set host name and IP address:
+## Set host name and IP address:
 1. See if IP address is already assigned via DHCP
 2. Find interface name
 3. Open /etc/sysconfig/network-scripts 
