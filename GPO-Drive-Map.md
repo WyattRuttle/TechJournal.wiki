@@ -7,5 +7,5 @@
 7. 
    * Action: Update 
    * Location: \\FS01\Sales 
-   * Use drive letter S
+   * Drive letter: S
 8. Click Apply, then okay, Reboot client computers 
