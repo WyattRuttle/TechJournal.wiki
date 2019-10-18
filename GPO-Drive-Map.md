@@ -5,7 +5,7 @@
 5. User Configuration -> Preferences -> Windows Settings -> Drive Mappings
 6. Right Click Drive Mappings, Select New – > Mapped Drive
 7. 
- * Action: Update 
- * Location: \\FS01\Sales 
- * Use drive letter S
+   * Action: Update 
+   * Location: \\FS01\Sales 
+   * Use drive letter S
 8. Click Apply, then okay, Reboot client computers 
