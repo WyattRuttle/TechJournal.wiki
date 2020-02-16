@@ -4,4 +4,6 @@ Build a new Ubuntu VM and use to run Docker container that will host a Wordpress
 [[netplan]]
 ### Docker - installation and set up
 [[DockerInstall]]
+### Docker-Compose - install docker-compose
+[[Docker-composeInstall]]
 
