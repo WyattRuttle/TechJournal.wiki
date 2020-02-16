@@ -1,6 +1,6 @@
 # Containerization with Docker
 Build a new Ubuntu VM and use to run Docker container that will host a Wordpress Blog
-## Networking - add static IP
+### Networking - add static IP
 [[netplan]]
 
 
