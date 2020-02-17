@@ -6,4 +6,5 @@ Build a new Ubuntu VM and use to run Docker container that will host a Wordpress
 [[DockerInstall]]
 ### Docker-Compose - install docker-compose
 [[Docker-composeInstall]]
-
+### Wordpress with Docker-compose
+[[Docker-composeWordpress]]
