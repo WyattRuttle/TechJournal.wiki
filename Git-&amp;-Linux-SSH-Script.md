@@ -24,5 +24,5 @@
 ### Git Push
 * Updates/"Pushes" files to remote repository
 * Opposite of pull: Syncs up the remote repository with the local repository
-* git push
+* `git push`
 
