@@ -6,7 +6,7 @@
 1. Working Directory which holds the actual files
 2. Index which acts as a staging area
 3. HEAD which points to the last commit made
-## Git Controls
+## Git Commands
 ### Git Clone
 * copies the remote repository to the machine
 * creates local repository
