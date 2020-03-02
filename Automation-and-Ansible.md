@@ -28,6 +28,7 @@
 * `ansible-galaxy install nginxinc.nginx`
 * This is a sample playbook file for deploying the Ansible Galaxy NGINX role in a localhost and installing the open source version of NGINX as a simple web server.
 * [playbook](https://raw.githubusercontent.com/WyattRuttle/TechJournal/master/nginx.yml)
-
+* run playbook
+* `ansible-playbook -i inventory.txt roles/nginx.yml
 
 
