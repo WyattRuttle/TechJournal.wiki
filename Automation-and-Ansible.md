@@ -38,8 +38,8 @@
 * Run script (Verbose since some VM's are already prepared for Ansible)
 * `.\ansible.ps1 -Verbose`
 * Create an inventory.txt file
-* `sudo nano inventory.txt'
-* 
+* `sudo nano inventory.txt`
+* `
 [windows]
 <windows hostname>
 [windows:vars]
@@ -47,10 +47,10 @@ ansible_user:<user that is Admin on target machine>
 ansible_connection=winrm
 ansible_winrm_server_cert_validation=ignore
 ansible_winrm_transport=ntlm
-ansible_winrm_port=5986
+ansible_winrm_port=5986`
 
 * Ping the host 
-* `ansible windows -i inventory.txt -m win_ping --ask-pass'
+* `ansible windows -i inventory.txt -m win_ping --ask-pass`
 * Enter host password
 ### Install programs
 * Create playbook
