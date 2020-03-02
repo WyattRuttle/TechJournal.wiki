@@ -24,6 +24,7 @@
 * `sudo apt-get install python-pip python-setuptools -y`
 * `sudo pip install wheel pywinrm pywinrm[kerberos]`
 ## Using Ansible Galaxy for Nginx Roles
+* edit inventory file and set ansible1 to nginx
 * `ansible-galaxy install nginxinc.nginx`
 * This is a sample playbook file for deploying the Ansible Galaxy NGINX role in a localhost and installing the open source version of NGINX as a simple web server.
 * [playbook](https://raw.githubusercontent.com/WyattRuttle/TechJournal/master/nginx.yml)
