@@ -39,7 +39,7 @@
 * `.\ansible.ps1 -Verbose`
 * Create an inventory.txt file
 * `sudo nano inventory.txt'
-* `
+* 
 [windows]
 <windows hostname>
 [windows:vars]
@@ -48,7 +48,7 @@ ansible_connection=winrm
 ansible_winrm_server_cert_validation=ignore
 ansible_winrm_transport=ntlm
 ansible_winrm_port=5986
-`
+
 * Ping the host 
 * `ansible windows -i inventory.txt -m win_ping --ask-pass'
 * Enter host password
