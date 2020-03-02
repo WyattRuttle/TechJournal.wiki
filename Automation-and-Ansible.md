@@ -39,8 +39,7 @@
 * `.\ansible.ps1 -Verbose`
 * Create an inventory.txt file
 * `sudo nano inventory.txt`
-* `
-[windows]
+`[windows]
 <windows hostname>
 [windows:vars]
 ansible_user:<user that is Admin on target machine>
