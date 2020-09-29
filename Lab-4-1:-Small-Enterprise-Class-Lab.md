@@ -12,3 +12,11 @@
 * `Router(config-if)# no shutdown`
 * `Router(config-if)# end`
 * `Router# copy run start`
+# DNS
+* Open generic server
+* Enable DNS
+* Input info
+* Open clients IP config
+* Enable DHCP
+* ipconfig /renew
+* type IP of dns in browser to check if working
