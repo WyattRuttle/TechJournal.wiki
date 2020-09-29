@@ -1,13 +1,14 @@
 # DHCP
-`RouterC # config terminal`
-`RouterC(config)# interface fa0/0`
-`RouterC(config-if)# ip address 10.10.0.1 255.255.255.0`
-`RouterC(config-if)# ip helper-address 192.168.1.10`
-`RouterC(config-if)# no shutdown`
-`RouterC(config-if)# exit`
-`RouterC(config)# interface fa1/0`
-`RouterC(config-if)# ip address 192.168.1.1 255.255.255.0`
-`RouterC(config-if)# ip helper-address 192.168.1.10`
-`RouterC(config-if)# no shutdown`
-`RouterC(config-if)# end`
-`RouterC# copy run start`
+* `Router: enable`
+* `Router# config terminal`
+* `Router(config)# interface fa0/0`
+* `Router(config-if)# ip address 10.10.0.1 255.255.255.0`
+* `Router(config-if)# ip helper-address 192.168.1.10`
+* `Router(config-if)# no shutdown`
+* `Router(config-if)# exit`
+* `Router(config)# interface fa1/0`
+* `Router(config-if)# ip address 192.168.1.1 255.255.255.0`
+* `Router(config-if)# ip helper-address 192.168.1.10`
+* `Router(config-if)# no shutdown`
+* `Router(config-if)# end`
+* `Router# copy run start`
