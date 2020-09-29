@@ -9,3 +9,5 @@
 > 1. `config t`
 > 2. `interface vlan [Number]`
 > 3. `ip helper-address [IP Address]`
+8. Go into the configuration on client workstations
+9. Change from static IP to DHCP
