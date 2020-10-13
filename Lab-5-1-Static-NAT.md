@@ -1,4 +1,4 @@
-## Configuration Router Interfaces
+## Configure Router Interfaces
 * `Router>enable`
 * `Router#configure terminal`
 * `Router(config)#hostname R1`
