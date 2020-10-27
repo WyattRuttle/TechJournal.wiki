@@ -7,10 +7,11 @@
 > * area 0 means they are direct neighbors
 
 ## OSPF Authentication
+### Router 1 config
 * `R1(config)#interface fastEthernet 0/0`
 * `R1(config-if)#ip ospf message-digest-key 1 md5 MYPASS`
 * `R1(config-if)#ip ospf authentication message-digest`
-
+### Router 3 config
 * `R2(config)#interface fastEthernet 0/0`
 * `R2(config-if)#ip ospf message-digest-key 1 md5 MYPASS`
 * `R2(config-if)#ip ospf authentication message-digest`
