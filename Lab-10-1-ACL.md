@@ -14,6 +14,11 @@
 ### Apply the ACL to the port for outbound traffic
 * `int se0/0/0`
 * `ip access-group 100 out`
+## Remove ACLS
+* From interface (`int se0/0/0`)
+* `no ip access-group _access-list-number_`
+* From global config (`conf t`)
+* `no access-list _access-list-number_`
 
 ## Summary of how to create ACLs
 1. `enable`
