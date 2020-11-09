@@ -5,6 +5,9 @@
 * Extended ACL 100-199
 * `access-list 1 deny 192.168.11.0 0.0.0.255`
 * `access-list 1 permit any`
+## Apply the ACL to the port for inbound traffic
+* `int se0/0/0`
+* `ip access-group 1 in`
 
 ## Summary of how to create ACLs
 1. `enable`
