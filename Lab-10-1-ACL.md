@@ -13,18 +13,14 @@
 
 3. `ip access-list extended name`
 
-4.remark remark
+4. `deny protocol [source source-wildcard] {any | host {address | name} {destination [destination-wildcard] {any | host {address | name} [log]`
 
-5. `deny protocol [source source-wildcard] {any | host {address | name} {destination [destination-wildcard] {any | host {address | name} [log]`
+5. `permit protocol [source source-wildcard] {any | host {address | name} {destination [destination-wildcard] {any | host {address | name} | object-group object-group-name} [log]`
 
-6.remark remark
+6. `permit protocol [source source-wildcard] {any | host {address | name} {destination [destination-wildcard] {any | host {address | name} [log]`
 
-7. `permit protocol [source source-wildcard] {any | host {address | name} {destination [destination-wildcard] {any | host {address | name} | object-group object-group-name} [log]`
+7. Repeat Steps 4 & 5 to specify more statements for your access list.
 
-8. `permit protocol [source source-wildcard] {any | host {address | name} {destination [destination-wildcard] {any | host {address | name} [log]`
+8. `end`
 
-9. Repeat Steps 4 through 7 to specify more statements for your access list.
-
-10. `end`
-
-11. `show ip access-lists`
+9. `show ip access-lists`
