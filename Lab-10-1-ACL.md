@@ -16,9 +16,9 @@
 * `ip access-group 100 out`
 ## Remove ACLS
 * From interface (`int se0/0/0`)
-* `no ip access-group access-list-number`
+* `no ip access-group access-list-number in|out`
 * From global config (`conf t`)
-* `no access-list access-list-number`
+* `no access-list standard|extended access-list-number`
 
 ## Summary of how to create ACLs
 1. `enable`
