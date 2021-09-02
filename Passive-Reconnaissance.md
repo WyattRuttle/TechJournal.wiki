@@ -1,0 +1,2 @@
+## What is Passive Reconnaissance
+In short, passive reconnaissance is a method of gaining information about a target without actively engaging with their network or getting them notified. The point is to make sure that the target has no way of knowing that you are gathering information on them and their network. 
