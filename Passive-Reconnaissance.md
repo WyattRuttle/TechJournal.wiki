@@ -6,3 +6,6 @@ In short, passive reconnaissance is a method of gaining information about a targ
 > * A great tool for custom queries is [Google Hacking Exploit Database](https://www.exploit-db.com/google-hacking-database)
 2. Shodan
 > * [Shodan](https://www.shodan.io/) is a search engine that lets users search for various types of servers connected to the internet using a variety of filters.
+3. Netcraft
+> * Netcraft offers many solutions for reconnaissance.
+> * One of the main solutions is their search engine that can tell you anything and everything about almost any website. This includes DNS, hosting history, emails, owners, employees, associated sites, and more. 
