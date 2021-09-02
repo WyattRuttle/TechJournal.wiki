@@ -1,2 +1,6 @@
 ## What is Passive Reconnaissance
 In short, passive reconnaissance is a method of gaining information about a target without actively engaging with their network or getting them notified. The point is to make sure that the target has no way of knowing that you are gathering information on them and their network. Passive Reconnaissance is a safe way of gathering OSINT (Open source Intelligence) or using public resources to learn about your target. Often this is used to get a list of IP address, names, emails, phone numbers, physical addresses, and any person information that can help with social engineering. 
+## Tools for Passive Reconnaissance
+* Google Hacking
+> Using specific and customized search queries to gather information on the target
+> A great tool for custom queries is [Google Hacking Exploit Database](https://www.exploit-db.com/google-hacking-database)
