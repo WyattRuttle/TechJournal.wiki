@@ -16,6 +16,9 @@
 * `# firewall-cmd --state`
 * `# firewall-cmd --permanent --add-port=80/tcp`
 * `# firewall-cmd --reload`
+## VYOS
+### Configuring interfaces
+
 ### Set up HTTPD/Apache
 * `sudo yum install httpd`
 * `sudo systemctl enable httpd`
