@@ -16,4 +16,8 @@
 * `# firewall-cmd --state`
 * `# firewall-cmd --permanent --add-port=80/tcp`
 * `# firewall-cmd --reload`
+### Set up HTTPD/Apache
+* `sudo yum install httpd`
+* `sudo systemctl enable httpd`
+* `sudo systemctl start httpd`
 * `# firewall-cmd --list-services`
