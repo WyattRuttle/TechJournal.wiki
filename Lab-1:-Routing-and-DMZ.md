@@ -21,3 +21,17 @@
 * `sudo systemctl enable httpd`
 * `sudo systemctl start httpd`
 * `# firewall-cmd --list-services`
+### Set up rsyslog
+* `nano /etc/rsyslog.conf`
+*  Uncomment 'Provides UDP syslog reception'
+*  Uncomment 'Provides UDP syslog reception'
+* You can check to see if rsyslog is listening appropriately to these ports
+* `sudo netstat -tupan | grep 514`
+* Create the following file
+* `touch /etc/rsyslog.d/sec350.conf`
+* Restart syslog
+* `sudo systemctl restart syslog`
+* Test with the following line
+* `logger -t test WriteAtestHere`
+* Check on the other server using
+* `sudo tail /var/log/messages file`
