@@ -26,7 +26,7 @@
 *  Uncomment 'Provides UDP syslog reception'
 *  Uncomment 'Provides UDP syslog reception'
 * You can check to see if rsyslog is listening appropriately to these ports
-* * `sudo netstat -tupan | grep 514`
+  * `sudo netstat -tupan | grep 514`
 * Create the following file
 * `touch /etc/rsyslog.d/sec350.conf`
 * Restart syslog
