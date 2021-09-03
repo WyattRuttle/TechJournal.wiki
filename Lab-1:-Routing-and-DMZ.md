@@ -10,3 +10,5 @@
 * `nmtui`
 * Make sure to change IPv4 conf to manual
 * enter information as you see fit
+* Or you can edit the conf with vi or nano
+* `vi /etc/sysconfig/network-scripts/ifcfg-enp0s3`
