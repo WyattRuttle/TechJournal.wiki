@@ -6,3 +6,6 @@
   * `#!/bin/bash`
   * `sudo nmap -sn 10.0.5.2-50 | awk '/is up/ {print up}; {gsub (/\(|\)/,""); up = $NF}' > sweep.txt`
 ## Reflection
+* We enumerated the hosts in our target network (10.0.5.0/24) by using various techniques. We began by using living off the land techniques (LOFL) and then started using tools.
+
+
