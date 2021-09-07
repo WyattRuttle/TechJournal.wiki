@@ -7,5 +7,6 @@
   * `sudo nmap -sn 10.0.5.2-50 | awk '/is up/ {print up}; {gsub (/\(|\)/,""); up = $NF}' > sweep.txt`
 ## Reflection
 * We enumerated the hosts in our target network (10.0.5.0/24) by using various techniques. We began by using living off the land techniques (LOFL) and then started using tools.
+* LOFL is named off the nature way of life, living by eating the food produced by the land. In cybersecurity, this means using legitimate programs (often pre installed) to perform the attack. Using pre installed software is easier and lessens the likeliness that the process will be flagged as suspicious.
 
 
