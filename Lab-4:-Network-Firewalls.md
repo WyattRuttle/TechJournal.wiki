@@ -13,3 +13,9 @@
 ### Explicitly tell the DMZ-to-WAN firewall to allow authorized connections initiated from the WAN back out again
 * `set firewall name DMZ-to-WAN rule 1 action accept`
 * `set firewall name DMZ-to-WAN rule 1 state established enable`
+### Port Forwarding
+* `set nat destination rule 10 description 'Port Forward: HTTP to 192.168.1.100'
+set nat destination rule 10 destination port '80'
+set nat destination rule 10 inbound-interface 'eth1'
+set nat destination rule 10 protocol 'tcp'
+set nat destination rule 10 translation address '192.168.1.100'`
