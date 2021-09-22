@@ -4,7 +4,7 @@
 ### Lock firewall down with a default drop directive and log violations of the firewall rules
 * `set firewall name WAN-to-DMZ default-action drop`
 * `set firewall name WAN-to-DMZ enable-default-log`
-* `set zone-policy zone DMZ from WAN firewall name Wan-to-DMZ
+* `set zone-policy zone DMZ from WAN firewall name Wan-to-DMZ`
 ### Allow http traffic from the WAN to the DMZ/web01
 * `set firewall name WAN-to-DMZ rule 10 action accept`
 * `set firewall name WAN-to-DMZ rule 10 destination address 172.16.50.3`
