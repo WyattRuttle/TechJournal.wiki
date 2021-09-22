@@ -10,3 +10,6 @@
 * `set firewall name WAN-to-DMZ rule 10 destination address 172.16.50.3`
 * `set firewall name WAN-to-DMZ rule 10 protocol tcp`
 * `set firewall name WAN-to-DMZ rule 10 description "Allow WAN access to Web01 HTTP"`
+### Explicitly tell the DMZ-to-WAN firewall to allow authorized connections initiated from the WAN back out again
+* `set firewall name DMZ-to-WAN rule 1 action accept`
+* `set firewall name DMZ-to-WAN rule 1 state established enable`
