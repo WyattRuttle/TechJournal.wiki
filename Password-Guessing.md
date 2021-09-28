@@ -1,0 +1,1 @@
+rsmangler --file wordlist.txt -x 12 -m 9 -l -s -e -i -p -u -a > mangled.txt
