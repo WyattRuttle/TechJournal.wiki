@@ -2,5 +2,15 @@
 CeWL is a ruby app which spiders a given url to a specified depth, optionally following external links, and returns a list of words which can then be used for password crackers such as John the Ripper.
 * `cewl -d 2 -m 5 -w docswords.txt https://example.com`
 * In this case I'm scanning to a depth (-d) of 2 and collecting words with a minimum length (-m) of 5 and saving to a file (-w)
+### RSMangler
+RSMangler will take a wordlist and perform various manipulations on it similar to those done by John the Ripper with a few extras. The main new feature is permutations mode which takes each word in the list and combines it with the others to produce all possible permutations (not combinations, order matters).
 * `rsmangler --file wordlist.txt -x 12 -m 9 -l -s -e -i -p -u -a > mangled.txt`
+* In this example I'm using the words from 'wordlist' with --file. I'm setting the maximum (-x) to 12 and the minimum (-m) to 9.
+* -l lowercase the word
+* -s swaps the case of the word
+* -e add 'ed' to the end of the word
+* -i add 'ing' to the end of the word
+* -p permutate all the words
+* -u uppercase the word
+### Hydra
 * `hydra -V -L Desktop/usernames.txt -P Desktop/mangledDuane.txt 10.0.5.20 http-post -f -t 4`
