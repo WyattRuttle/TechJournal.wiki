@@ -13,4 +13,9 @@ RSMangler will take a wordlist and perform various manipulations on it similar t
 * -p permutate all the words
 * -u uppercase the word
 ### Hydra
-* `hydra -V -L Desktop/usernames.txt -P Desktop/mangledDuane.txt 10.0.5.20 http-post -f -t 4`
+Hydra is a parallelized login cracker that supports numerous protocols.
+* `hydra -V -L Desktop/usernames.txt -P Desktop/mangledWords.txt 10.0.5.20 http-post -f -t 4`
+* -v / -V / -d  verbose mode / show login+pass for each attempt / debug mode
+* -f / -F   exit when a login/pass pair is found (-M: -f per host, -F global)
+* -l LOGIN or -L FILE  login with LOGIN name, or load several logins from FILE
+* -t TASKS  run TASKS number of connects in parallel (per host, default: 16)
