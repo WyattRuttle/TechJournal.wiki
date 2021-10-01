@@ -1,3 +1,5 @@
+## Premise
+In this lab, we exploit a server by taking an informed guess on the usernames and passwords. For this lab, all of the usernames follow a specific pattern (first.last) and the passwords are based on information in the employee's bios. We use CEWL to extract the key words from the bios, build a list, mangle is using rsmangler, and attempt login (via http-post and ssh) using hydra.
 ## Software
 ### Cewl
 CeWL is a ruby app which spiders a given url to a specified depth, optionally following external links, and returns a list of words which can then be used for password crackers such as John the Ripper.
@@ -20,3 +22,4 @@ Hydra is a parallelized login cracker that supports numerous protocols.
 * -f / -F   exit when a login/pass pair is found (-M: -f per host, -F global)
 * -l LOGIN or -L FILE  login with LOGIN name, or load several logins from FILE
 * -t TASKS  run TASKS number of connects in parallel (per host, default: 16)
+## Reflection
