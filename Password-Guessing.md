@@ -23,3 +23,4 @@ Hydra is a parallelized login cracker that supports numerous protocols.
 * -l LOGIN or -L FILE  login with LOGIN name, or load several logins from FILE
 * -t TASKS  run TASKS number of connects in parallel (per host, default: 16)
 ## Reflection
+This lab was a lot of fun. Shows how easy it is to crack a password if your password is simple and based on personal information. In the future, I'd like to learn a more subtle way of cracking a password. One where we are not sending 10's of thousands of requests. 
