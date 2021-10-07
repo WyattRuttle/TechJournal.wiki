@@ -19,9 +19,11 @@ The first field is a numerical number that tell's you the hashing algorithm that
 
 ### Unshadow utility
 Unshadow is a utility that combines passwd and shadow files. We are doing this so that we can feed the output file into John the Ripper
-*  unshadow password-file shadow-file
-
+*  `unshadow password-file shadow-file`
 
 ### Using John the Ripper to crack the hashes
+* `john unshadowFile`
+When completed type:
+* `john unshadowFile --show`
 
 
