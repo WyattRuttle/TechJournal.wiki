@@ -16,3 +16,6 @@ The first field is a numerical number that tell's you the hashing algorithm that
 * $5 =SHA-256 Algorithm
 * $6 =SHA-512 Algorithm
 
+### Using John the Ripper to crack the hashes
+
+
