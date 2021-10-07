@@ -5,6 +5,7 @@ At this point, we have the credentials for a user in the sudoer group that can S
   * `cat /etc/passwd | tail -n 3`
 * As root, dump the last 3 entries in the /etc/shadow file to the terminal using cat
   * `cat /etc/shadow | tail -n 3`
+
 ### Understanding the hashes
 Shadow works in this format:
 * $id$salt$hashed
@@ -15,6 +16,11 @@ The first field is a numerical number that tell's you the hashing algorithm that
 * $2a=eksblowfish Algorithm
 * $5 =SHA-256 Algorithm
 * $6 =SHA-512 Algorithm
+
+### Unshadow utility
+Unshadow is a utility that combines passwd and shadow files. We are doing this so that we can feed the output file into John the Ripper
+*  unshadow password-file shadow-file
+
 
 ### Using John the Ripper to crack the hashes
 
