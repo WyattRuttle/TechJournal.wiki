@@ -8,6 +8,7 @@ At this point, we have the credentials for a user in the sudoer group that can S
 ### Understanding the hashes
 Shadow works in this format:
 * $id$salt$hashed
+
 The first field is a numerical number that tell's you the hashing algorithm that's being used.
 * $1 = MD5 hashing algorithm.
 * $2 =Blowfish Algorithm is in use.
