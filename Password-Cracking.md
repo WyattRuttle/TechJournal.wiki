@@ -23,6 +23,7 @@ Unshadow is a utility that combines passwd and shadow files. We are doing this s
 
 ### Using John the Ripper to crack the hashes
 * `john unshadowFile`
+
 When completed type:
 * `john unshadowFile --show`
 
