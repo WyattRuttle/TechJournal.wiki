@@ -26,5 +26,13 @@ Unshadow is a utility that combines passwd and shadow files. We are doing this s
 
 When completed type:
 * `john unshadowFile --show`
+### Hashcat
+Hashcat is a popular and effective password cracker
+* run hashcat against rockyou.txt
+* `hashcat -m 1800 -a 0 -o unshadowFile usersFile rockyou.txt`
+
+
+
+
 
 
