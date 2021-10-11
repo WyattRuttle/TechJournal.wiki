@@ -32,7 +32,7 @@ Hashcat is a popular and effective password cracker
 * `hashcat -m 1800 -a 0 -o unshadowFile usersFile rockyou.txt`
 
 ## Reflection
-
+This lab was a valuable lesson on password security. Humans are bad at making passwords. We make predictable, guessable, easy-to-remember passwords. It's important that we use password generators and store our passwords with safe tools. Utilities such as Hashcat and JTR make it super easy to crack hashes and gain access to systems.  
 
 
 
