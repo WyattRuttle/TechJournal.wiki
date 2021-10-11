@@ -1,4 +1,4 @@
-## Background
+## Premise
 At this point, we have the credentials for a user in the sudoer group that can SSH into the server. 
 ### Getting the hashes
 * dump the last 3 entries in /etc/passwd file to the terminal using cat
@@ -16,7 +16,7 @@ The first field is a numerical number that tell's you the hashing algorithm that
 * $2a=eksblowfish Algorithm
 * $5 =SHA-256 Algorithm
 * $6 =SHA-512 Algorithm
-
+## Software
 ### Unshadow utility
 Unshadow is a utility that combines passwd and shadow files. We are doing this so that we can feed the output file into John the Ripper
 *  `unshadow password-file shadow-file`
@@ -31,6 +31,7 @@ Hashcat is a popular and effective password cracker
 * run hashcat against rockyou.txt
 * `hashcat -m 1800 -a 0 -o unshadowFile usersFile rockyou.txt`
 
+## Reflection
 
 
 
