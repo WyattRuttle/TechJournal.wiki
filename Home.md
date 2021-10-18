@@ -10,6 +10,3 @@
 # Topics
 
 * [[Networking]]
-* [[Security]]
-* [[OpnSense Administration]]
-* [[Linux Administration]]
