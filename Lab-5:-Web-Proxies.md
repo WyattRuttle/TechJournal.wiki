@@ -16,4 +16,7 @@ Configure Squid proxy service
 > * `acl localnet src 110.220.330.0/24`
 * Restart squid
 > * `sudo systemctl restart squid`
+* Allow squid service through firewall
+* `sudo firewall-cmd --zone=public --add-service=squid --permanent`
+
 
