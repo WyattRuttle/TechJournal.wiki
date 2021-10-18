@@ -22,3 +22,5 @@ In this lab, I configured my log01 server to store its logs in an organized mann
 * change directory to splunk bin `cd /opt/splunk/bin`
 * start splunk `./splunk start --accept-license`
 * enable splunk to boot up at start `./splunk enable boot-start`
+### Allow Splunk through Firewall
+* Open the webUI port 8000/tcp on firewall
