@@ -12,4 +12,6 @@ A proxy server provides a gateway between users and the internet. It is a server
 > * `sudo systemctl status squid`
 Configure Squid proxy service
 > * `sudo nano /etc/squid/squid.conf`
+* add a source IP range with an ACL
+> * `acl localnet src 110.220.330.0/24`
 
