@@ -1,5 +1,5 @@
 # Wyatt's Tech Journal
-## Courses
+# Courses
 * [[SYS255-F19]]
 * [[SYS265-S20]]
 * [[NET330-F20]]
