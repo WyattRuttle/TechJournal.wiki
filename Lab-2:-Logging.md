@@ -32,6 +32,10 @@ Choose source
 Select segment in path to be '4' and add hostname directory
 * /var/log/remote-syslog/hostname
 Create new index called 'remote-syslog'
+Fix Splunk memory issues if they occur:
+* Settings → Server Settings → General Settings → Index settings
+* change Pause indexing to 500 (500 MB)
+* Settings → Server Control → Restart Splunk
 
 
 
