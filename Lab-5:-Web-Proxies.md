@@ -10,4 +10,5 @@ A proxy server provides a gateway between users and the internet. It is a server
 > * `sudo systemctl enable squid`
 * Check the status of squid server
 > * `sudo systemctl status squid`
+> * `/etc/squid/squid.conf`
 
