@@ -26,12 +26,12 @@ In this lab, I configured my log01 server to store its logs in an organized mann
 * Open the webUI port 8000/tcp on firewall
 ### Edit Splunk settings
 * Set up directory
-* Settings → Data Inputs → Files and Directories → New Local File and Directory
+> * Settings → Data Inputs → Files and Directories → New Local File and Directory
 * Choose source
-* Operating System->linux_messages_syslog 
-* Select segment in path to be '4' and add hostname directory
-* /var/log/remote-syslog/hostname
-* Create new index called 'remote-syslog'
+> * Operating System->linux_messages_syslog 
+> * Select segment in path to be '4' and add hostname directory
+> * /var/log/remote-syslog/hostname
+> * Create new index called 'remote-syslog'
 * Fix Splunk memory issues if they occur:
 > * Settings → Server Settings → General Settings → Index settings
 > * change Pause indexing to 500 (500 MB)
