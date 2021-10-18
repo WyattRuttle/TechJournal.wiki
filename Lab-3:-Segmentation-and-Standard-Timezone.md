@@ -3,6 +3,6 @@ In this Lab, I segmented the network by adding a management network (MGMT). The 
 ### Change Timezone
 * Check timezone: `date`
 * Set timezone: `sudo timedatectl set-timezone UTC`
-
+* restart rsyslog
 
 
