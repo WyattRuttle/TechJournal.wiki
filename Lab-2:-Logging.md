@@ -24,3 +24,15 @@ In this lab, I configured my log01 server to store its logs in an organized mann
 * enable splunk to boot up at start `./splunk enable boot-start`
 ### Allow Splunk through Firewall
 * Open the webUI port 8000/tcp on firewall
+### Edit Splunk settings
+Set up directory
+* Settings → Data Inputs → Files and Directories → New Local File and Directory
+Choose source
+* Operating System->linux_messages_syslog 
+Select segment in path to be '4' and add hostname directory
+* /var/log/remote-syslog/hostname
+Create new index called 'remote-syslog'
+
+
+
+
