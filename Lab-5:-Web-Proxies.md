@@ -17,6 +17,6 @@ Configure Squid proxy service
 * Restart squid
 > * `sudo systemctl restart squid`
 * Allow squid service through firewall
-* `sudo firewall-cmd --zone=public --add-service=squid --permanent`
+> * `sudo firewall-cmd --zone=public --add-service=squid --permanent`
 
 
