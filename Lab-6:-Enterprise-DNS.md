@@ -7,13 +7,23 @@
 * Install
 ### Configure Forward Lookup Zones
 * right click on the hostname of your MGMT server within DNS Manager, and select the top option - "Configure a DNS Server"
-The following are the steps through the wizard. After each selection press "Next" to continue
   * Create a forward lookup zone
   * This server maintains the zone
   * Zone name = sec350.local
   * Create a new file with this file name
   * Do not allow dynamic updates
-  * Yes, it should forward... + add ip of fw01/edge01 LAN interface (172.16.150.2) -- hit next then finish
+### Add hosts
+* right-click the zone name (sec350.local)
+  * New Host (A or AAA)
+  * Add all of your hosts
+### Reverse Lookup Zones
+* Right click "Reverse lookup zones"
+* new zone
+* Primary zone
+* IPv4 Reverse Lookup Zone
+* Under "Network ID": 172.16.200.
+* All other settings after this are defaults, continue to Finish
+ 
 
 
 
