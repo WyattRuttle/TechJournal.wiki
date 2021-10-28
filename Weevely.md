@@ -11,8 +11,6 @@ Weevely is straight forward and only shows three arguments in the help menu (-h)
 * generate
   * Generate new agent
   * `weevely generate <password> <path>`
-## This lab
-In this lab I did the following to create a Weevely PHP web shell:
-1. Created a php agent
-2. 
+# Reflection
+This lab was a great lesson on being stealthy when uploading a PHP web shell. Weevely is a phenomenal tool that creates a PHP agent with a very small footprint. Weevely simulates a telnet-like connection so that it is more likely to go unnoticed. During the lab I ran a Wireshark capture against the TCP stream of Weevely to see what was going on. As it promises, the entire TCP stream was encoded and could not be read by the naked eye. 
 
