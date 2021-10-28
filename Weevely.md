@@ -11,3 +11,8 @@ Weevely is straight forward and only shows three arguments in the help menu (-h)
 * generate
   * Generate new agent
   * `weevely generate <password> <path>`
+## This lab
+In this lab I did the following to create a Weevely PHP web shell:
+1. Created a php agent
+2. 
+
