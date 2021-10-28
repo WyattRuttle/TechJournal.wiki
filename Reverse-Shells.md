@@ -3,7 +3,7 @@ A reverse shell is a shell session established on a connection that is initiated
 ## Netcat
 For this lab, we used Netcat (NC) on our Linux machine as the listener. 
   * `nc -nlv -p 4449`
-  * -n numeric-only IP addresses, no DNS
-  * -l listen mode, for inbound connects
-  * -v verbose [use twice to be more verbose]
-  * -p port
+  * `-n` numeric-only IP addresses, no DNS
+  * `-l` listen mode, for inbound connects
+  * `-v` verbose [use twice to be more verbose]
+  * `-p` port
