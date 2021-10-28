@@ -4,9 +4,10 @@ Weevely is a stealth PHP web shell that simulate telnet-like connection. It is a
 Weevely is straight forward and only shows three arguments in the help menu (-h)
 * terminal
   * Run terminal or command on the target
-  *
+  * `weevely <URL> <password> [cmd]`
 * session
   * Recover an existing session
+  * `weevely session <path> [cmd]`
 * generate
   * Generate new agent
   * `weevely generate <password> <path>`
