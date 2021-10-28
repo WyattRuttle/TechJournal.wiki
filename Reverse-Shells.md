@@ -1,3 +1,9 @@
 # Reverse Shell
 A reverse shell is a shell session established on a connection that is initiated from a remote machine, not from the local host. Attackers who successfully exploit a remote command execution vulnerability can use a reverse shell to obtain an interactive shell session on the target machine and continue their attack.
-## Reverse shell linux
+## Netcat
+For this lab, we used Netcat (NC) on our Linux machine as the listener. 
+  * `nc -nlv -p 4449`
+  * -n numeric-only IP addresses, no DNS
+  * -l listen mode, for inbound connects
+  * -v verbose [use twice to be more verbose]
+  * -p port
