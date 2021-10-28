@@ -22,4 +22,5 @@ A reverse shell is a shell session established on a connection that is initiated
   * Select the Start button > Settings > Update & Security > Windows Security and then Firewall & network protection. Open Windows Security settings.
   * Under Microsoft Defender Firewall, switch the setting to "OFF"
   * Restart machine
+# Reflection
 
