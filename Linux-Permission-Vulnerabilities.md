@@ -13,3 +13,4 @@ Three variations of the find command for getting SUID executables:
 * `find / -perm -4000 -type f -exec ls -la {} 2>/dev/null \;`
 * `find / -uid 0 -perm -4000 -type f 2>/dev/null`
 * `find / -perm -u=s -type f 2>/dev/null`
+# Find World Writeable Files
