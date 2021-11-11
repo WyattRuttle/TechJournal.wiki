@@ -2,3 +2,6 @@
 "SUID which stands for set user ID, is a Linux feature that allows users to execute a file with the permissions of a specified user. For example, the Linux ping command typically requires root permissions in order to open raw network sockets. By marking the ping program as SUID with the owner as root, ping executes with root privileges anytime a low privilege user executes the program."
 When checking the file permissions, an S is injected between the first group
 >  `-rwsr-xr-x–`The ‘s’ character instead of ‘x’ indicates that the SUID bit is set.
+# Find SUID Executables
+* `find / -perm -4000 -type f -exec ls -la {} 2>/dev/null \;`
+* `find / -uid 0 -perm -4000 -type f 2>/dev/null`
