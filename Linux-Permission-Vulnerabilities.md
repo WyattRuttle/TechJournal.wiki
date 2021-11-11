@@ -3,5 +3,7 @@
 When checking the file permissions, an S is injected between the first group
 >  `-rwsr-xr-x–`The ‘s’ character instead of ‘x’ indicates that the SUID bit is set.
 # Find SUID Executables
+Three variations of the find command for getting SUID executables:
 * `find / -perm -4000 -type f -exec ls -la {} 2>/dev/null \;`
 * `find / -uid 0 -perm -4000 -type f 2>/dev/null`
+* `find / -perm -u=s -type f 2>/dev/null`
