@@ -15,3 +15,8 @@ Three variations of the find command for getting SUID executables:
 * `find / -perm -u=s -type f 2>/dev/null`
 # Find World Writeable Files
 * `find . -perm -o+w -exec -type f 2>/dev/null`
+#Privelege Escalation via writeable /etc/password/
+* create password
+  * `openssl passwd -1 -salt [user] [password]`
+* copy root from /etc/password/
+* paste output of 
