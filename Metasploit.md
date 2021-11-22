@@ -24,7 +24,7 @@ Metasploit is a penetration testing framework that comes preinstalled on Kali Li
 
 
 
-## [Full Tutorial](https://github.com/rapid7/metasploit-framework/wiki/Using-Metasploit#getting-started)
+## [Metasploit Tutorial](https://github.com/rapid7/metasploit-framework/wiki/Using-Metasploit#getting-started)
 # Reflection
 Using Metasploit was a lot of fun. I'm glad that we learned about how Metasploit works before actually using it. Learning the primitive tools before using the abstract ones set us up to have a more full understanding of the software, let us appreciate how much easier this is, and also helped us understand that most hacking is not plug and play. Real-world pen testing is far more complicated and it is important that we understand how to do in-depth research and know how to customize our tools.
 
