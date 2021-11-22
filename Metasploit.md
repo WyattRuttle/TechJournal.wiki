@@ -10,3 +10,10 @@ Metasploit is a penetration testing framework that comes preinstalled on Kali Li
 * `use 6`
 4. Show what options need to be input to use the exploit
 * `options`
+5. Enter your necessary input for options
+* For the exploit I chose, I needed to enter the USERNAME, PASSWORD, RHOST, and LHOST
+* ex: `set USERNAME gandalf`
+* ex: `LHOST wg0`
+6. Run Exploit
+* `exploit`
+
