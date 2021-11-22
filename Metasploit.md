@@ -8,4 +8,5 @@ Metasploit is a penetration testing framework that comes preinstalled on Kali Li
 3. Choose exploit to use
 * I chose the 6th one in this case as it was for RCE
 * `use 6`
-4. 
+4. Show what options need to be input to use the exploit
+* `options`
