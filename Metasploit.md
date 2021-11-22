@@ -15,6 +15,6 @@ Metasploit is a penetration testing framework that comes preinstalled on Kali Li
 * ex: `set USERNAME gandalf`
 * ex: `set LHOST wg0`
 6. Run Exploit
-## [Full tutorial](https://github.com/rapid7/metasploit-framework/wiki/Using-Metasploit#getting-started)
 * `exploit`
+## [Full Tutorial](https://github.com/rapid7/metasploit-framework/wiki/Using-Metasploit#getting-started)
 
