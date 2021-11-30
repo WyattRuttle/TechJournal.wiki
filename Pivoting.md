@@ -1,0 +1,2 @@
+# Pivoting
+Pivoting (also known as Island Hopping) refers to method used by penetration testers that uses compromised systems to attack other systems on the same network to avoid restrictions such as firewall configurations, which may prohibit direct access to all machines.
